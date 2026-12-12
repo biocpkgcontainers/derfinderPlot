@@ -49,8 +49,9 @@ Description: This package provides plotting functions for results from the
     required for making these plots from the core functionality of derfinder.
 License: Artistic-2.0
 LazyData: false
-URL: https://github.com/leekgroup/derfinderPlot
-BugReports: https://support.bioconductor.org/t/derfinderPlot
+URL: https://github.com/leekgroup/derfinderPlot,
+    https://leekgroup.github.io/derfinderPlot/
+BugReports: https://support.bioconductor.org/tag/derfinderPlot
 biocViews: DifferentialExpression, Sequencing, RNASeq, Software, Visualization, ImmunoOncology
 RoxygenNote: 7.3.2
 Encoding: UTF-8
