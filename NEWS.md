@@ -1,3 +1,31 @@
+# derfinderPlot 1.48.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* `derfinderPlot` now uses `cli` and `rlang` for its error, warning, and other
+messages, following the tidyverse style, as done in `biocthis` for
+<https://github.com/lcolladotor/biocthis/issues/47>. The message from
+`plotCluster()` about large windows now names the right argument,
+`forceLarge`, instead of `forgeLarge`.
+
+MINOR IMPROVEMENTS
+
+* Updated the GitHub Actions workflow with `biocthis::use_bioc_github_action()`
+from `biocthis` version 1.25.24, keeping the lines specific to `derfinderPlot`.
+* Added the R-universe GitHub Actions workflow with
+`biocthis::use_bioc_runiverse_action()`. It runs the same build, check, and
+`BiocCheck` steps that R-universe runs for Bioconductor packages. The `README`
+now has two R-universe badges: one for the Bioconductor R-universe checks at
+<https://bioc.r-universe.dev/derfinderPlot> and one for the results of this workflow.
+* The `URL` field of `DESCRIPTION` and `_pkgdown.yml` now include the URL of
+the documentation website, as `pkgdown::check_pkgdown()` requires. `BugReports`
+and the links to the Bioconductor support site now use the
+`https://support.bioconductor.org/tag/derfinderPlot` format.
+* The GitHub Actions workflow of the `RELEASE_3_24` branch checks the package
+with Bioconductor 3.24.
+* These changes were backported from `derfinderPlot` versions 1.49.1 and
+1.49.2 in Bioconductor devel.
+
 # derfinderPlot 1.48.1
 
 BUG FIXES

@@ -123,8 +123,8 @@ plotOverview <- function(regions, annotation = NULL, type = 'pval',
 
     ## Assign chr lengths if needed
     if (any(is.na(seqlengths(regions)))) {
-        message(paste(Sys.time(),
-            'plotOverview: assigning chromosome lengths from hg19!'))
+        cli::cli_inform(c("i" = "{format(Sys.time())} plotOverview: assigning
+            chromosome lengths from hg19!"))
         seqlengths(regions) <- seqlengths(getChromInfoFromUCSC('hg19',
             as.Seqinfo = TRUE))[
                 mapSeqlevels(names(seqlengths(regions)), 'UCSC')]
