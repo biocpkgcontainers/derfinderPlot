@@ -1,3 +1,14 @@
+# derfinderPlot 1.48.1
+
+BUG FIXES
+
+* Fixed `plotCluster()`, which failed with "`data` must be uniquely named but
+has duplicate columns" when `txdb` was supplied. The transcripts track that
+`ggbio::autoplot()` creates for `TxDb` objects can contain duplicated columns,
+which newer versions of `ggplot2` and `rlang` reject. `plotCluster()` now
+removes them before calling `ggbio::tracks()`. This also fixes the vignette,
+which failed to build on Bioconductor.
+
 # derfinderPlot 1.21.4
 
 SIGNIFICANT USER-VISIBLE CHANGES

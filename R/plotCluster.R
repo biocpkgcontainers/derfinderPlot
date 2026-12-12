@@ -256,6 +256,14 @@ plotCluster <- function(
         )
     }
 
+    ## Work-around for ggbio's autoplot() for TxDb objects, which can create
+    ## layers with duplicated columns (such as two identical 'stepping'
+    ## columns) that make tracks() fail with "`data` must be uniquely named
+    ## but has duplicate columns".
+    if (!is.logical(p.transcripts)) {
+        p.transcripts <- .dedup_layer_columns(p.transcripts)
+    }
+
     ## Work-around https://github.com/lawremi/ggbio/issues/159
     ## with code from https://github.com/lawremi/ggbio/blob/94a43058698a2f251c1ac6f6adf70a31cedd60af/R/Tracks-class.R#L126-L130
     wh <- c(start(wh), end(wh))
