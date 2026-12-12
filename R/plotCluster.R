@@ -148,7 +148,12 @@ plotCluster <- function(
     l <- width(cluster) + 2 * min(maxExtend, width(cluster))
 
     if (l > 1e+05 & !forceLarge) {
-        message(paste("No plot will be made because the data is too large. The window size exceeds 100 kb. To ignore this, use the advanced argument 'forgeLarge'."))
+        cli::cli_inform(c(
+            "!" = "No plot will be made because the data is too large: the
+            window size exceeds 100 kb.",
+            "i" = "To ignore this, use the advanced argument
+            {.code forceLarge = TRUE}."
+        ))
         return(invisible(l))
     }
 

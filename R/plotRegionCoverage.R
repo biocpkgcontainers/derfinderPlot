@@ -135,9 +135,10 @@ plotRegionCoverage <- function(
     ## Make sure that the user is not going beyond the number of regions
     N <- max(whichRegions)
     if (N > length(regions)) {
-        warning(paste(
-            "'whichRegions' exceeds the number of regions available.",
-            "Dropping invalid indexes."
+        cli::cli_warn(c(
+            "{.arg whichRegions} exceeds the number of regions available
+            ({length(regions)}).",
+            "i" = "Dropping invalid indexes."
         ))
         whichRegions <- whichRegions[whichRegions <= length(regions)]
     }
@@ -156,14 +157,14 @@ plotRegionCoverage <- function(
     if (!is.null(txdb)) {
         stopifnot(is(txdb, "TxDb"))
         if (verbose) {
-            message(paste(Sys.time(), "plotRegionCoverage: extracting Tx info"))
+            cli::cli_inform(c("i" = "{format(Sys.time())} plotRegionCoverage: extracting Tx info"))
         }
         tx <- exonsBy(txdb)
         ov <- findOverlaps(regions[whichRegions], tx, ignore.strand = TRUE)
         txList <- split(tx[subjectHits(ov)], queryHits(ov))
         if (length(txList) > 0) {
             if (verbose) {
-                message(paste(Sys.time(), "plotRegionCoverage: getting Tx plot info"))
+                cli::cli_inform(c("i" = "{format(Sys.time())} plotRegionCoverage: getting Tx plot info"))
             }
             poly.data <- lapply(txList, .plotData)
             names(poly.data) <- seq_len(length(regions))[whichRegions[as.integer(names(poly.data))]]

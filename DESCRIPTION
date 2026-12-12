@@ -1,7 +1,7 @@
 Package: derfinderPlot
 Type: Package
 Title: Plotting functions for derfinder
-Version: 1.49.1
+Version: 1.49.2
 Date: 2026-12-11
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
     = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X")),
@@ -12,6 +12,7 @@ Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"), email
 Depends:
     R(>= 3.2)
 Imports:
+    cli (>= 3.6.0),
     derfinder (>= 1.1.0),
     Seqinfo,
     GenomeInfoDb (>= 1.45.9),
@@ -27,6 +28,7 @@ Imports:
     plyr,
     RColorBrewer,
     reshape2,
+    rlang (>= 1.0.0),
     S4Vectors (>= 0.9.38),
     scales,
     utils
