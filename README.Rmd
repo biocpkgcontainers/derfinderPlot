@@ -19,6 +19,7 @@ knitr::opts_chunk$set(
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Bioc release status](http://www.bioconductor.org/shields/build/release/bioc/derfinderPlot.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/derfinderPlot)
 [![Bioc devel status](http://www.bioconductor.org/shields/build/devel/bioc/derfinderPlot.svg)](https://bioconductor.org/checkResults/devel/bioc-LATEST/derfinderPlot)
+[![R-universe checks](https://bioc.r-universe.dev/derfinderPlot/badges/checks)](https://bioc.r-universe.dev/derfinderPlot)
 [![Bioc downloads rank](https://bioconductor.org/shields/downloads/release/derfinderPlot.svg)](http://bioconductor.org/packages/stats/bioc/derfinderPlot/)
 [![Bioc support](https://bioconductor.org/shields/posts/derfinderPlot.svg)](https://support.bioconductor.org/tag/derfinderPlot)
 [![Bioc history](https://bioconductor.org/shields/years-in-bioc/derfinderPlot.svg)](https://bioconductor.org/packages/release/bioc/html/derfinderPlot.html#since)
@@ -26,6 +27,7 @@ knitr::opts_chunk$set(
 [![Bioc dependencies](https://bioconductor.org/shields/dependencies/release/derfinderPlot.svg)](https://bioconductor.org/packages/release/bioc/html/derfinderPlot.html#since)
 [![Codecov test coverage](https://codecov.io/gh/leekgroup/derfinderPlot/branch/devel/graph/badge.svg)](https://codecov.io/gh/leekgroup/derfinderPlot?branch=devel)
 [![R build status](https://github.com/leekgroup/derfinderPlot/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/leekgroup/derfinderPlot/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/leekgroup/derfinderPlot/actions/workflows/r-universe.yml/badge.svg)](https://github.com/leekgroup/derfinderPlot/actions/workflows/r-universe.yml)
 [![GitHub issues](https://img.shields.io/github/issues/leekgroup/derfinderPlot)](https://github.com/leekgroup/derfinderPlot/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/leekgroup/derfinderPlot)](https://github.com/leekgroup/derfinderPlot/pulls)
 <!-- badges: end -->
